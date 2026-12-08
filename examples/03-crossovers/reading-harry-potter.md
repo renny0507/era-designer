@@ -1,5 +1,7 @@
 # 用新方法重读：哈利波特
 
+> **English summary** — The re-read with the new method: institutions, scarcities, taboos, daily life, the deletion test, and the four intersection points between the two prototypes.
+
 **这一份是"解读"这一步的实际操作记录**，用来证明新方法能抓出 HP 的特征。
 
 ---

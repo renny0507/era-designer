@@ -1,5 +1,7 @@
 # 检查清单 · 索引
 
+> **English summary** — Index for the card set. Pick one card per step; **20 items are mandatory every run**, the rest are triggered by setting type (closed system, stellar scale, constructs, mixed sources…). Also maps the older checklist IDs to the current cards.
+
 **不要再从头读到尾。**按当前环节取一张卡，填完它，打勾，再换下一张。
 
 ---

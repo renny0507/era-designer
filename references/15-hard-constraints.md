@@ -1,5 +1,7 @@
 # 15 · 硬约束：特征可以改形，底线不能破
 
+> **English summary** — Seven hard constraints (medium, pressure, airtightness, breathing, temperature, structure, information), the priority order when a feature conflicts with physics ("keep the silhouette, embed the mechanism"), and the opposite-environment table so you never copy a seabed rule onto an island.
+
 ---
 
 ## 一、一条原则分两半

@@ -1,5 +1,7 @@
 # 海底秦 · 交付三问验收
 
+> **English summary** — The three delivery questions answered honestly: creativity failed at the image level (nine ideas in text, five in frames), physics scored 4/6 because the breathing branch had no air supply.
+
 按 `17-delivery-quality.md` 给现有交付物打分。**目的：看它到底成不成立。**
 
 ---

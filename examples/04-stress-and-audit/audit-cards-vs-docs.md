@@ -1,5 +1,7 @@
 # 全量对偶检查报告
 
+> **English summary** — Audit of the card set against the method files: only two of eleven cards pointed at any file. The cards had quietly become blank worksheets.
+
 **查什么**：18 个方法文件里的每一条要求，在 11 张卡里有没有对应的动作。
 
 **查法**：机械抽取（章节、硬要求词、清单编号、文件引用）＋ 逐项核对。

@@ -1,7 +1,8 @@
 # 卡 08 · 出图与质检
 
-**何时用**：要出图了。**出图前必问用户，出图后必检。**
+> **English summary** — Machine metrics first (six numbers against a per-shot-type reference), then visual checks item by item, then one of three verdicts. An outlier is not a failure — it is a signal to stop and look. Also: ask the user before rendering, always.
 
+**何时用**：要出图了。**出图前必问用户，出图后必检。**
 
 **配套文件**：`16-render-paths.md` 路径选型与本地三个坑 · `13-prompt-anatomy.md` 一致性衰减对照表 · **`19-image-qc.md` 机器项与阈值自校准**
 ## 出图前

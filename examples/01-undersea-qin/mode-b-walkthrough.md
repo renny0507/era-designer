@@ -1,5 +1,7 @@
 # 验证：海底秦 · B 轻量路径
 
+> **English summary** — Mode B walked card by card; found that mandatory item C3.3 sat inside a gate Mode B skips.
+
 用修订后的 skill 走一遍轻量用法。**目的：验证"十件器物＋必检二十条＋触发表"这套改动是否真的更好用。**
 
 ---

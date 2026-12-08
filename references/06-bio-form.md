@@ -1,5 +1,7 @@
 # 06 · 生物形态推导
 
+> **English summary** — Six-step form derivation from environment, and ten environment→form rules (pressure, light, gravity, medium, thermal budget).
+
 **形态不是设计出来的，是环境算出来的。**
 
 任何一具身体，都要能回答：这个形状解决了什么生存问题？答不出，就是借来的，不是长出来的。

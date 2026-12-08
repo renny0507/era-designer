@@ -1,7 +1,8 @@
 # 卡 09 · 交付
 
-**何时用**：要交付了。**流程跑通不等于交付成立。**
+> **English summary** — The three delivery questions with counting methods: creativity (≥6 things that exist only in this world), recognizability (core symbols ≥1 per frame, counted separately for each prototype of a crossover), physics (chosen branch, all consequences carried, no open flame where impossible).
 
+**何时用**：要交付了。**流程跑通不等于交付成立。**
 
 **配套文件**：`17-delivery-quality.md` 三问原文与分支表 · `04-output-templates.md` Part A 字段与 **Part C 推演整图规范** · `05-visual-assets.md` Part B 字段
 ## 三问

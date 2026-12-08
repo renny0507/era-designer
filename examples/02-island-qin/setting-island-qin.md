@@ -1,5 +1,7 @@
 # 热带小岛上的秦朝
 
+> **English summary** — Environment transplant: technology frozen, geography swapped to a tropical island. Derives the water ration, the coral-lime kiln, and the ventilated lining that lets black stay sacred under a tropical sun.
+
 按 skill 全套推演。**技术等级不变，只换地理气候**——这是之前没跑过的一类。
 
 ---

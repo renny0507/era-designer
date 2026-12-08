@@ -6,6 +6,8 @@ whenToUse: 要为一个故事或世界定时代基调；已有一个科技点或
 
 # 时代设定推演
 
+> **English summary** — A worldbuilding skill that rejects inconsistent settings. Three usage modes (full / light / render-only), seven gates G0–G7, fifteen principles. It always opens with six questions — most importantly which *layer* the user means: the ability, the imagery, or the institution — then separates the **symbol layer** (what makes a frame recognizable) from the **structure layer** (how the world runs). Pure index: read a card per step, never the whole set.
+
 **一句话**：给出一个时代或科技程度，推出一整套自洽的世界，并产出能直接出图的资产。
 
 ---

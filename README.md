@@ -99,7 +99,7 @@ references/
 examples/                   23 real run logs, failures included
 ```
 
-> **Language note.** The methodology files are written in Chinese — the skill was built for Chinese-language worldbuilding and its traps are Chinese-specific (e.g. a description of "交领长袍" defaults to a Japanese kimono, and "五个字" defaults to the Five Constants). An English translation of the body is not included yet. The cards and section numbers are language-neutral, so the structure is readable regardless.
+> **Language note — bilingual.** The body of every file is written in Chinese, because the skill was built for Chinese-language worldbuilding and many of its traps are Chinese-specific (a "交领长袍" defaults to a Japanese kimono; "五个字" defaults to the Five Constants). **Every one of the 56 files opens with an English summary** that states what the file is for and what it actually prevents, so the method is readable end to end in English even though the working text is Chinese.
 
 ---
 

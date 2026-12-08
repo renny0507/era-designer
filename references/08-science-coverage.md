@@ -1,5 +1,7 @@
 # 08 · 学科覆盖与科学校验
 
+> **English summary** — 33 disciplines, what each determines, and **recipes by setting type** — so you never check all of them. Includes island and magic recipes, and the rule that magic reduces the five science questions to two.
+
 **逐门检查自然学科，标出有／弱／缺。**
 
 判据：这个学科会不会直接决定「环境参数、生物形态、器物形态、社会规模」四者之一。会，就必须在覆盖表里。

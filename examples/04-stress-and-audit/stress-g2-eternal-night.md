@@ -1,5 +1,7 @@
 # G2 压测：冰下海洋的永夜世界
 
+> **English summary** — G2 (biology) stress-tested on its own, on an ice-covered eternal-night ocean. Produced four structural checks, including "a symbol channel must be compatible with the medium".
+
 **G2（生物）是七道门禁里唯一没被压测过的。**这一轮专门测它。
 
 选这个环境，因为它把生物的每一环都逼到极限：

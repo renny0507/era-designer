@@ -1,5 +1,7 @@
 # 三案压测：skill 在哪一环失效
 
+> **English summary** — Three structurally different settings (magic kingdom, near future, closed habitat) used to find where the method breaks; each broke in a different place.
+
 用三种**结构完全不同**的设定跑 G0—G4，只记"哪条清单填不出来"。
 
 | 案 | 能力来源 | 系统边界 | 压测什么 |

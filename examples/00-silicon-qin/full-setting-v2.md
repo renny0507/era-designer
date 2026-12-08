@@ -1,5 +1,7 @@
 # 硅基星球的秦 · 全套设定（v2 全套）
 
+> **English summary** — The assembled setting after the retro loop: low dome, eight limbs, rim photoreceptor band, sedimentary shell with growth rings.
+
 `era-designer` 完整输出：**Part A 文字设定 + Part B 视觉资产 + Part C 推演导图**。
 按新版标准：十二类器物（衣食住行打头）、环境独立成层、科学校验五问、非现实提示词规则。
 

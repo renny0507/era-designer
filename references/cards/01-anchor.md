@@ -1,7 +1,8 @@
 # 卡 01 · 定锚
 
-**何时用**：开工第一步。拨开关、拆要素、列硬约束。
+> **English summary** — Four fill-in tables: switches, feature mapping (form / symbol / behaviour / institution), a four-layer table (matter / institution / symbol / physiology), and seven hard constraints. Plus the **symbol list** (core / secondary / misleading) and dual-prototype counting for crossover settings.
 
+**何时用**：开工第一步。拨开关、拆要素、列硬约束。
 
 **第零步之一：问询。**先过 `00-ask.md` 六条，复述确认，再往下。（不许猜）
 

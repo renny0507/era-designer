@@ -1,5 +1,7 @@
 # 七案覆盖测试：把分类组合跑遍
 
+> **English summary** — Seven cases covering every value of source / boundary / magnitude / biology / scale. Produced seven general findings, including "the cost must be countable".
+
 每个案例只走 G0—G4 的关键判定，记"哪条清单填不出"。
 
 ---

@@ -1,5 +1,7 @@
 # 14 · 特征要素：先解读，再拆解
 
+> **English summary** — Read before you split. Four questions (institution / scarcity / taboo / daily life), the **deletion test** (remove the core ability — is the work still recognizable?), the three-tier symbol list, and dual-prototype counting for crossovers.
+
 ## 零、先解读：从"设定"到"特征"
 
 **误读的根源：把设定当成"能力包"，只取它的超能力。**

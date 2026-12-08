@@ -1,7 +1,8 @@
 # 卡 03 · 生物
 
-**何时用**：环境定完，推生物。生物决定能力上限。
+> **English summary** — Three-way type choice (evolved / known / constructed). Evolved runs the twelve-ring origin chain, ≥3 retro rounds and trophic completeness; constructed requires a replication-cost table, or the constructs will fill the world. Four structural checks catch channel–medium mismatch, signal energy cost, population ceiling and missing decomposers.
 
+**何时用**：环境定完，推生物。生物决定能力上限。
 
 **配套文件**：`10-origin-chain.md` 起源链十二环 · `09-retro-loop.md` 回溯循环 · `06-bio-form.md` 形态推导 · `08-science-coverage.md` 生物类配方
 ## 先三选一

@@ -1,7 +1,8 @@
 # 卡 07c · 器物画面（写器物图时用）
 
-**何时用**：写器物多视图、细节组、器物叙事图。
+> **English summary** — Multi-view triple (three views + what the top view must reveal + how many legs the side view shows), at least one connection sentence (tie / pass-through / inlay), four layers of material, replica rules, and the text rule.
 
+**何时用**：写器物多视图、细节组、器物叙事图。
 
 **配套文件**：`13-prompt-anatomy.md` 多视图、连接句、材质四层 · `14-feature-elements.md` 复制体写法
 ## 底表：多视图三件套

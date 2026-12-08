@@ -1,5 +1,7 @@
 # 海底秦 · 全套推演（四张表填满）
 
+> **English summary** — Filling the four completeness tables produced fourteen items the earlier pass had missed, starting with the air bladder.
+
 按 `18-completeness.md` 重推。**前几轮都是半套，这次补全。**
 
 ---

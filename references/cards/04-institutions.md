@@ -1,7 +1,8 @@
 # 卡 04 · 制度
 
-**何时用**：生物与环境定完，推制度。制度决定"谁可以"。
+> **English summary** — Every institution must state *how it is implemented* — otherwise you have "same institution, new technology". Two communication radii must be computed separately (governance vs control); when they differ, that gap is usually the setting's central political fact. Class table needs ≥5 same-object-different-form pairs.
 
+**何时用**：生物与环境定完，推制度。制度决定"谁可以"。
 
 **配套文件**：`11-conflict-resolution.md` 四层拆分（制度层怎么改写） · `12-scope-and-branches.md` 契约来源与封闭系统
 ## 底表一：逐条改写

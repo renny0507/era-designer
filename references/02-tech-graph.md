@@ -1,5 +1,7 @@
 # 02 · 技术推演图（本 skill 的核心）
 
+> **English summary** — Capability prerequisites and consequences: what unlocks what, and which claimed capability silently breaks when its prerequisite is missing.
+
 一张表回答一个问题：**能做到 X，什么必然已经成立、什么必然已经改变。**
 
 用法三步：

@@ -1,5 +1,7 @@
 # 卡 00 · 问询（开工前，必做）
 
+> **English summary** — Six questions to ask before deriving — intent, what the user most wants to see, **which layer** the reference means, what must be kept, delivery scope, and hard yes/no symbols. Ask with an option-based question tool (never a wall of prose), then restate in three lines and wait for a nod. Guessing "Harry Potter world" as "a world with magic" produced three unusable renders.
+
 **先问，不许猜。**一个设定词常有多种读法；猜错方向，后面全废。
 
 ---

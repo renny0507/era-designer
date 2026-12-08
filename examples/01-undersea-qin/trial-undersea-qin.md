@@ -1,5 +1,7 @@
 # 海底的秦朝 · 全流程（G0—G5，本轮到提示词为止）
 
+> **English summary** — First full pass at an undersea Qin: the sealed sphere, the two-stage lock as "the pass", and sinking books instead of burning them.
+
 按新标准走。本轮只到 G5，出图另行确认。
 
 ---

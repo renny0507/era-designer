@@ -1,7 +1,8 @@
 # 卡 07b · 场景画面（写环境图时用）
 
-**何时用**：写全景、建立镜头、场景叙事图。
+> **English summary** — Panorama five essentials (depth / repeated units / human scale / boundary / path), a craft-mark table (a material *name* is not a visible trace: rammed earth needs horizontal lift lines), and the text rule.
 
+**何时用**：写全景、建立镜头、场景叙事图。
 
 **配套文件**：`14-feature-elements.md` 全景五必填原文 · `13-prompt-anatomy.md` 工艺痕与尺度
 ## 底表：全景五必填

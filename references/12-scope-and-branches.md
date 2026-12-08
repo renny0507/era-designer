@@ -1,5 +1,7 @@
 # 12 · 适用边界与分支
 
+> **English summary** — Two switches (capability source, system boundary), five capability sources with their mandatory fields, closed-system checks, and four magnitudes of change: full derivation, three-variable, environment transplant, rule injection.
+
 按三种结构不同的设定压测后写出的边界说明。**先定两个开关，再走流程。**
 
 ---

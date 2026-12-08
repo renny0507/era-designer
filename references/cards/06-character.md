@@ -1,7 +1,8 @@
 # 卡 06 · 人物（写人物提示词时用）
 
-**何时用**：写人物。**拿这张卡，不要再翻别的卡。**
+> **English summary** — Character base table (bone structure, three identifiable facial marks, body traces, props) plus multi-view rules: give each angle a **visible cue** ("only one eye visible"), repeat any must-match feature after every view, and always add the modern-face exclusion sentence.
 
+**何时用**：写人物。**拿这张卡，不要再翻别的卡。**
 
 **配套文件**：`13-prompt-anatomy.md` 十字段、多视图判据、一致性衰减 · `14-feature-elements.md` 特征落在细节
 ## 底表（填满再写文字，转写时不许删行）

@@ -1,7 +1,8 @@
 # 卡 02 · 环境
 
-**何时用**：定完锚，推环境。环境决定生物与器物。
+> **English summary** — Eight environment items, each stating what it determines. Start by picking a setting type so you only check the relevant disciplines (33 available, never all). The five science questions must be answered in prose, not ticked.
 
+**何时用**：定完锚，推环境。环境决定生物与器物。
 
 **配套文件**：`08-science-coverage.md` 学科配方与五问原版 · `15-hard-constraints.md` 相反环境对照
 ## 第一步：选设定类型，列本次必查学科

@@ -1,5 +1,7 @@
 # 18 · 全套推演：不许推半套
 
+> **English summary** — Four completeness tables that stop half-derivations: branch consequences (with setting / object / frame columns), the twelve-category derivation matrix (each category needs a transposed *and* a newly born version), the power-and-energy chain, and scarcity→rationing.
+
 **推演的常见失败不是推错，是推一半就停。**
 
 | 半套的症状 | 例（海底秦） |

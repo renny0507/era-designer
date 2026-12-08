@@ -1,5 +1,7 @@
 # 海底秦 · 特征要素映射表
 
+> **English summary** — Feature-element map for Qin → undersea: what is transposed, what is re-argued (black recast as "light-saving"), what changes carrier.
+
 按 `14-feature-elements.md` 做。**先拆要素，再问三句，最后才画。**
 
 ---

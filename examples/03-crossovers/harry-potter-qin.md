@@ -1,5 +1,7 @@
 # 按卡走：哈利波特世界里的秦朝
 
+> **English summary** — The first crossover attempt, read as "a world with magic". Three renders came back with zero Potter symbols; this is the failure that forced the symbol-layer rule.
+
 **这次压的是"能力来源＝魔法"这条路。**之前只在 `12` 里定义了，没实跑过。
 
 ---

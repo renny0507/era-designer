@@ -1,5 +1,7 @@
 # 13 · 提示词训练手册
 
+> **English summary** — The prompt training manual. Ten fields with pass lines, five failure classes measured in practice, and §4.8 — the **default-package master table**: every blank you leave (a category word, a count, a subtractive description) gets filled with the model's most familiar thing, and in Chinese that means hanfu, the Five Constants and modern faces.
+
 **一条提示词只有一个标准：别人照着它，能画出同一张图。**
 
 写不出这个效果，不是模型不行，是这句话没落到画得出来的程度。

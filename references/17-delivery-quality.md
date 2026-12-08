@@ -1,5 +1,7 @@
 # 17 · 交付质检三问
 
+> **English summary** — The three delivery questions with counting methods and pass lines, the branch table for "does it breathe air", and the delivery traps. Two of the three failed on a real run: ideas covered in text but not in images, and a physics branch chosen but not carried through.
+
 流程能跑通，不等于交付物成立。**交付物要过三问，缺一问就打回。**
 
 ---

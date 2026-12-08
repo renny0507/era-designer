@@ -1,5 +1,7 @@
 # 01 · 技术基线：六个域怎么定级
 
+> **English summary** — Six-domain technology grading (energy, computation, manufacture, material, biology, transport) with a GURPS-style TL ladder and the Kardashev scale for civilisations.
+
 不要用一个总分。**一个字宙的先进程度是六个独立的分。**
 
 | 域 | 定级问的问题 |

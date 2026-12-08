@@ -1,5 +1,7 @@
 # 16 · 出图路径：本地与云端怎么选
 
+> **English summary** — Local ComfyUI versus cloud Seedream: measured comparison, selection table (default to cloud; local for zero-cost drafts and structural regularity), and three operational pitfalls — prompt length multiplies render time, occasional 503s need retries, never put Chinese prompts in a .ps1.
+
 两条路都实测过。**按图种选，不按习惯选。**
 
 ---

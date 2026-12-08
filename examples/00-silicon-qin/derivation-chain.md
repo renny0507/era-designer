@@ -1,5 +1,7 @@
 # 硅基秦 · 完整推演链（从生命起源到器物）
 
+> **English summary** — Twelve-ring origin chain for a silicon-based Qin. Shows how each biological ring is argued from the environment rather than invented.
+
 **一条链，十二环，不断。**每环给三样东西：**假设、依据（哪门学科）、现实映射（地球上的对应物）**。
 
 现实映射的作用不是装饰——**读者靠它理解，也靠它判断可信度。**

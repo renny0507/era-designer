@@ -1,5 +1,7 @@
 # 按卡走 B 档：热带小岛上的秦朝
 
+> **English summary** — A full Mode B walkthrough showing each card's fill-in process, including three places where the cards changed the conclusion.
+
 **逐卡显示**：填表过程（含判断依据）→ 输出 → 打勾 → 卡住的地方。
 
 B 档范围：卡 01 → 02 → 03 → 04 → 05。不出图、不出导图。

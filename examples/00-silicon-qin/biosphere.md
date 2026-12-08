@@ -1,5 +1,7 @@
 # 硅基秦 · 生物圈（除"人"之外的生物）
 
+> **English summary** — Six organisms with an explicit two-level food chain. The missing-link check is what exposed the absent decomposers.
+
 环境八项定完之后，生物圈才成立。**一个世界不能只有主角这一种生物。**
 
 每一条都走同样的推导：环境参数 → 代谢 → 感官 → 形态。

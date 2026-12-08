@@ -1,5 +1,7 @@
 # 硅基秦 · 回溯记录（四轮）
 
+> **English summary** — Four retro rounds that killed the humanoid form: an unearned biped at 1.4 g, no head (infrared plus vibration needs no imaging), and a crystal-plate assembly that was masonry, not growth.
+
 用 `09-retro-loop.md` 的循环，把第一版的硅基人打回来。
 
 ---

@@ -1,5 +1,7 @@
 # 04 · Part A 产出模板（文字设定七项）
 
+> **English summary** — Part A field specification, and the Part C derivation-poster spec: five fixed layers, L4 cards that must carry a trace-back line, and the legend / reading / check / gap footer.
+
 Part B（视觉资产）见 `05-visual-assets.md`。
 
 四张表 + 一条判据。**写成表，不写成段落。**

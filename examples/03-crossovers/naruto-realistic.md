@@ -1,5 +1,7 @@
 # 现实生活中的火影忍者 · 完整推演
 
+> **English summary** — Naruto with chakra treated as real biological energy: every jutsu gets an energy bill, and the village ceiling is set by the farmland around it.
+
 **读法**：A（能力落地）＋ C（制度成立）｜**用途**：设定＋出图｜**符号**：护额／苦无／螺旋纹／写轮眼／影斗笠
 
 前面卡 01—04 已推（查克拉的能量账单、忍村是外包公司、两条半径）。本轮补卡 05 与出图。

@@ -1,5 +1,7 @@
 # 07 · 非现实环境的出图提示词规则
 
+> **English summary** — Default-package traps and vocabulary swaps for non-Earth settings: which Earth-bound words smuggle in the wrong imagery, and what to say instead.
+
 **这个项目组的提示词规则和现实向项目不一样，必须单独一套。**
 
 现实向项目里，"像地球"是对的；非现实设定里，"像地球"就是错的。

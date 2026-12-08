@@ -1,5 +1,7 @@
 # 03 · 器物四问与分层
 
+> **English summary** — Four questions for any object, the twelve categories (clothing, food, shelter and transport first), and the eight-step energy-acquisition chain.
+
 ## 一、四问
 
 对今天每一类器物，问四个问题，落一个标签。

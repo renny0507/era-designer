@@ -1,5 +1,7 @@
 # 试跑：海底秦朝 · G0—G7 全流程
 
+> **English summary** — The same setting walked through G0–G7 with all six checklists filled. Part C was still missing at the end — which is exactly what the gate is for.
+
 一次完整走查，六份清单实填。**目的：看流程能不能闭环，哪里还卡。**
 
 ---

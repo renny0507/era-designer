@@ -1,5 +1,7 @@
 # 秦·光速纪元 · 全流程试跑（G0—G7，不出图）
 
+> **English summary** — A dry run of the Qin-at-light-speed setting that overturned its own premise: light still has delay, so beyond the solar system Qin institutions devolve into feudalism.
+
 目的不是产出，是**验证流程能不能抓出设定里的错**。
 
 ---

@@ -1,5 +1,7 @@
 # 10 · 起源链：十二环
 
+> **English summary** — The twelve-ring origin chain, origin → inheritance → metabolism → compartment → multicellular → body plan → senses → cognition → manipulation → symbols → society → artifacts. Every ring needs a hypothesis, a basis and an Earth mapping.
+
 **设定生物之前，先回答：生命从哪来。**
 
 跳过起源，后面全是拍脑袋。起源一经确定，遗传、代谢、隔室、体形、认知、器物全部是它的后果。

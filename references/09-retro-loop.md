@@ -1,5 +1,7 @@
 # 09 · 回溯循环：用已知科学反复推，直到推不动
 
+> **English summary** — The retro loop: run the derivation backwards for at least three rounds under five disciplines (chemistry, thermal, mechanics, ecology, information). A feature that cannot survive retro should be killed, not patched.
+
 **设定不是一次写成的，是一轮轮打回来的。**
 
 每一轮都问同一件事：**这条设定，违反了哪条已知规律？用什么代价抵偿？**

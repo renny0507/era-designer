@@ -1,5 +1,7 @@
 # 分类覆盖测试
 
+> **English summary** — A matrix of every category value, then the six empty cells tested. Five of six got stuck — and four of those five were missing rules, not missing care.
+
 **目标**：把 skill 里定义的每个分类的每个取值都跑一遍，看哪一格卡住。
 
 ---

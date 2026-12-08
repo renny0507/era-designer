@@ -1,5 +1,7 @@
 # 硅基秦 · 器物十二类清点
 
+> **English summary** — Twelve object categories for a world where heat is the currency and solid vibration replaces sound.
+
 按新版 `era-designer` 的十二类重过一遍。**前四类是衣食住行。**
 
 ---

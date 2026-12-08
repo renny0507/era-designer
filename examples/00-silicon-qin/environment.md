@@ -1,5 +1,7 @@
 # 硅基秦 · 环境设定（星球八项）
 
+> **English summary** — Eight environment items (1.4 g, 400 °C, dark-red star, no water), each stating what it forced downstream.
+
 时代设定里最上游那一层。**技术、生物、社会、器物全部从这八项推出来。**
 
 ---

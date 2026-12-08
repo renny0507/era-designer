@@ -1,5 +1,7 @@
 # 05 · 视觉资产：十类器物、人物、服饰、场景
 
+> **English summary** — Part B asset fields, plus the judgement for choosing exactly ten core objects — appear ≥3 times, represent a category, answer "what keeps this world running".
+
 Part B 的执行手册。**目标是让每一条都能直接粘进生图工具。**
 
 ---

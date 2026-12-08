@@ -1,7 +1,8 @@
 # 卡 07 · 服饰（写衣服时用）
 
-**何时用**：写任何服装。**衣服是最容易串到别的文化的地方。**
+> **English summary** — Ten costume fields — the footwear line is the one most often forgotten, after which the model adds bare feet for tropical settings. The near-synonym landmine table is the point: without it a Chinese cross-collar robe renders as a kimono and a flat-topped cap as a truncated cone.
 
+**何时用**：写任何服装。**衣服是最容易串到别的文化的地方。**
 
 **配套文件**：`13-prompt-anatomy.md` 形制的"像什么"写法 · `14-feature-elements.md` 形制要素的三种处理
 ## 底表（十项，缺一项模型自己补）

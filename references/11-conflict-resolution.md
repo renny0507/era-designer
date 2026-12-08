@@ -1,5 +1,7 @@
 # 11 · 矛盾消解：四层拆分法
 
+> **English summary** — The four-layer split (matter must be re-derived; institutions keep their skeleton but rewrite implementation; symbols stay as-is; physiology follows biology) and the anti-patterns: explaining away technology with ruins, lost arts, monopoly or segregation cancels the premise.
+
 **当一个设定自相矛盾时，先别急着解释，先分层。**
 
 矛盾大多不在同一个层上。把层拆开，冲突往往自动消失。

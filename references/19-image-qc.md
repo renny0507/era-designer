@@ -1,5 +1,7 @@
 # 19 · 出图质检：机器项怎么定
 
+> **English summary** — Six machine metrics, what each one catches, and **self-calibrated thresholds**: build three reference shots per setting (wide / medium / close), then compare within ±15–25%. An outlier triggers a review, not a verdict.
+
 **机器项不是"合格线"，是"异常报警器"。**它的作用是把你漏看的东西顶到眼前，不是替你做决定。
 
 ---

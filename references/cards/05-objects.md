@@ -1,7 +1,8 @@
 # 卡 05 · 器物（设定层）
 
-**何时用**：制度定完，出器物。**这是扫描，不是输出。**
+> **English summary** — Scan all twelve categories, then output **exactly ten** core objects with a reason each. Four completeness tables (branch consequences / derivation matrix with transposed *and* newly born versions / power chain / scarcity→rationing). A reduced version exists for the three-variable mode, so it does not get padded.
 
+**何时用**：制度定完，出器物。**这是扫描，不是输出。**
 
 **配套文件**：`18-completeness.md` 全套四张表（本卡只给位置，判据在原文） · `03-objects-lens.md` 器物四问与能量链 · `12-scope-and-branches.md` 环境移植的失效／变质／替代表
 ## 底表一：十二类扫描（逐类扫过，不留空行）
