@@ -1,151 +1,158 @@
-# era-designer · 时代设定推演
+# era-designer
 
-给一个时代或科技程度，推出一整套自洽的世界，并产出能直接出图的视觉资产。
+**A worldbuilding skill that argues back.**
 
-不是"编设定"，是**有依据地往外推**：每一步都能回溯到上游一条环境、生物或制度依据；每一道关卡都有可勾选的检查项，不通过就退回。
+Give it an era or a technology level — historical, contemporary, futuristic, any region — and it derives a self-consistent world, then produces visual assets you can render directly.
 
----
-
-## 它解决什么问题
-
-写架空世界最难的不是想不出点子，是**点子之间互相矛盾**：
-
-- 说有光速航行，行政却还是实时的
-- 说住海底，房子却开着天窗
-- 说是有魔法的世界，画面里却没有一处认得出是哪部作品
-- 说推了十件器物，衣食住行却缺了一类
-
-这份 skill 把这些矛盾变成**可检查的条目**。它的核心不是知识库，是**一整套会打回你的流程**。
+It is not a setting generator. It is a **gated process that rejects your setting** when it contradicts itself: a civilization with light-speed travel but zero-lag administration, a seabed city with skylights, a "magic world" whose renders show no recognizable sign of the source work.
 
 ---
 
-## 怎么用
+## The problem it solves
 
-| 用法 | 什么时候 | 做哪几关 | 交付什么 |
+The hard part of worldbuilding is not ideas. It is **ideas that contradict each other**:
+
+- You declare light-speed ships, but administration still reacts in real time.
+- You put a city underwater, but the buildings have open tops.
+- You say "Harry Potter world", but a viewer cannot name the work from the frame.
+- You promise ten objects, but clothing or transport is missing from the list.
+
+This skill turns those contradictions into **checkable items**. Its core is not a knowledge base — it is a process that will fail your draft.
+
+---
+
+## Three ways to use it
+
+| Mode | When | Gates | Deliverable |
 |---|---|---|---|
-| **A 全流程** | 要做一部片、一个游戏世界 | G0→G7 | Part A 文字＋B 资产＋C 推演整图＋各卡打勾记录 |
-| **B 轻量（默认推荐）** | 只想先看方向对不对 | G0＋G1＋G3 一条＋G4 十件 | 一页定锚＋要素映射＋环境八项＋阶层与空间对应＋十件器物表 |
-| **C 只出图** | 设定已有，缺图 | G5＋G6 | 提示词＋图＋质检记录 |
+| **A · Full** | Making a film or a game world | G0→G7 | Part A text + Part B assets + Part C derivation poster + signed checklists |
+| **B · Light** (default) | You only want to test the direction | G0 + G1 + one line of G3 + G4 (ten objects) | One-page anchor, feature map, eight environment items, class-to-space mapping, ten-object table |
+| **C · Render only** | Setting exists, images missing | G5 + G6 | Prompts, images, QC records |
 
-**开工前必问六条**（"你说的这个设定指哪一层：能力／意象／制度"），问完复述，等点头再动手。这一条是拿真实返工换来的。
+**Before anything: ask six questions.** Most of all — *"when you say this setting, which layer do you mean: the ability, the imagery, or the institution?"* Three readings produce three completely different worlds. Ask, restate in three lines, wait for a nod.
+
+That rule exists because of a real failure: "Harry Potter world" was read as "a world with magic", three renders came back with zero recognizable traces of the work, and all three were discarded.
 
 ---
 
-## 七道门禁
+## Seven gates
 
 ```
-G0 定锚 → G1 环境 → G2 生物 → G3 制度 → G4 器物 → G5 提示词 → G6 出图 → G7 交付
- 卡01      卡02      卡03      卡04      卡05     卡06/07/07b/07c   卡08     卡09
+G0 anchor → G1 environment → G2 biology → G3 institutions → G4 objects → G5 prompts → G6 render → G7 delivery
+ card 01      card 02         card 03        card 04          card 05       cards 06/07/07b/07c  card 08    card 09
 ```
 
-顺序不可换：技术被环境与生物决定；器物被制度与技术共同决定。
+The order is not negotiable: technology is decided by environment and biology; objects are decided by institutions and technology.
 
-| 门禁 | 通过条件 |
+| Gate | Passes when |
 |---|---|
-| G0 定锚 | 两开关已拨、特征要素与符号清单已列、硬约束七项已填 |
-| G1 环境 | 八项无空缺，每项写"决定了什么"；五问逐条作答 |
-| G2 生物 | 类型三选一；演化则跑起源链十二环＋回溯 ≥3 轮＋层级完备 |
-| G3 制度 | 每条制度写出"靠什么实现"；通信半径算出两条（治理／控制） |
-| G4 器物 | 十二类扫描过、**恰好十件**核心器物、全套四张表填满 |
-| G5 提示词 | 十字段齐；形制可数＋连接句；零负向零抽象 |
-| G6 出图质检 | 机器项六数值＋目视逐条；先问过用户 |
-| G7 交付 | **过交付三问**：创意 ≥6 ／ 辨识（符号）核心 ≥1 每图 ／ 物理分支后果全覆盖 |
+| **G0 anchor** | Two switches set (source of capability, system boundary); feature mapping and **symbol list** filled; seven hard constraints listed |
+| **G1 environment** | All eight items present, each stating what it determines; the five science questions answered in prose |
+| **G2 biology** | Type chosen (evolved / known / constructed); if evolved, the twelve-ring origin chain + ≥3 retro rounds + complete trophic layers |
+| **G3 institutions** | Every institution states *how it is implemented*; **two radii** computed (governance vs control) |
+| **G4 objects** | Twelve categories scanned, **exactly ten** core objects, all four completeness tables filled |
+| **G5 prompts** | Ten fields present; countable form + at least one connection sentence; zero negative or abstract words |
+| **G6 render QC** | Six machine metrics against a per-shot-type reference, plus item-by-item visual check; user asked first |
+| **G7 delivery** | **Three questions**: creativity ≥6 ／ recognizability (core symbols ≥1 per frame) ／ physical branch fully carried through |
 
 ---
 
-## 目录
+## Repository layout
 
 ```
-SKILL.md                    主文件：三种用法、七道门禁、十五条原则、执行纪律
+SKILL.md                    Main file: three modes, seven gates, fifteen principles, discipline
+README.md                   This file
 references/
-  checklists.md             索引：按环节取哪张卡、必检项、触发表
-  cards/                    13 张作业卡（每张＝底表＋打勾＋雷区）
-    00-问询.md              开工前六问与复述
-    01-定锚.md              开关、要素映射、归层表、硬约束
-    02-环境.md              八项、学科配方、五问
-    03-生物.md              起源链、回溯、层级完备、造物成本
-    04-制度.md              改写表、通信半径、阶层
-    05-器物.md              十二类扫描、选十件、全套四表
-    06-人物.md              人物底表、多视图判据、当代美型排除句
-    07-服饰.md              服饰十项、近义雷区表
-    07b-场景画面.md         全景五必填、工艺痕、文字规则
-    07c-器物画面.md         多视图、连接句、材质四层
-    08-出图质检.md          机器项、目视项、三档结论
-    09-交付.md              三问、交付物清单
-  01-tech-baseline.md       六域分级与技术基线
-  02-tech-graph.md          24 条能力前置与后果
-  03-objects-lens.md        器物四问、十二类、能量链
-  04-output-templates.md    Part A 字段、Part C 推演整图规范
-  05-visual-assets.md       Part B 资产字段、选十件的判据
-  06-bio-form.md            形态推导六步
-  07-prompt-rules-nonearth.md  默认包与词汇替换
-  08-science-coverage.md    33 门学科、按类型配学科、五问
-  09-retro-loop.md          回溯循环与五科清单
-  10-origin-chain.md        起源链十二环
-  11-conflict-resolution.md 四层拆分与反模式
-  12-scope-and-branches.md  两个开关、四种来源、封闭系统、四档变更幅度
-  13-prompt-anatomy.md      提示词训练手册（十字段、五类缺陷、默认包总表）
-  14-feature-elements.md    先用解读再拆解：四问、删掉法、符号清单、双原型
-  15-hard-constraints.md    硬约束七项、相反环境对照
-  16-render-paths.md        本地与云端选型
-  17-delivery-quality.md    交付三问
-  18-completeness.md        全套四张表
-  19-image-qc.md            机器项六指标与阈值自校准
-examples/                   23 篇实跑记录（见下）
+  checklists.md             Index: which card to pick up at which step; required items; trigger table
+  cards/                    13 working cards (each = fill-in tables + checkboxes + pitfalls)
+    00-ask.md               Six questions before starting
+    01-anchor.md            Switches, feature map, four-layer table, hard constraints
+    02-environment.md       Eight items, discipline recipe, five questions
+    03-biology.md           Origin chain, retro loop, trophic completeness, construct cost
+    04-institutions.md      Rewrite table, two radii, class table
+    05-objects.md           Twelve-category scan, pick ten, four completeness tables
+    06-character.md         Character base table, multi-view rules, modern-face exclusion
+    07-costume.md           Ten costume fields, near-synonym landmine table
+    07b-scene-shot.md       Panorama five essentials, craft marks, text rules
+    07c-object-shot.md      Multi-view, connection sentences, four layers of material
+    08-image-qc.md          Machine metrics, visual checklist, three verdicts
+    09-delivery.md          Three questions, deliverable list
+  01-tech-baseline.md       Six-domain tech grading
+  02-tech-graph.md          Capability prerequisites and consequences
+  03-objects-lens.md        Four questions for objects, twelve categories, energy chain
+  04-output-templates.md    Part A fields, Part C derivation-poster spec
+  05-visual-assets.md       Part B fields, how to pick the ten
+  06-bio-form.md            Six-step form derivation
+  07-prompt-rules-nonearth.md  Default-package traps and vocabulary swaps
+  08-science-coverage.md    33 disciplines, recipes by setting type
+  09-retro-loop.md          Retro loop and five-discipline checklist
+  10-origin-chain.md        Twelve-ring origin chain
+  11-conflict-resolution.md Four-layer split and anti-patterns
+  12-scope-and-branches.md  Two switches, five capability sources, closed systems, four magnitudes of change
+  13-prompt-anatomy.md      Prompt training manual (ten fields, five failure classes, default-package master table)
+  14-feature-elements.md    Read before you split: four questions, deletion test, symbol list, dual prototype
+  15-hard-constraints.md    Seven hard constraints, opposite environments
+  16-render-paths.md        Local ComfyUI vs cloud selection
+  17-delivery-quality.md    The three delivery questions
+  18-completeness.md        The four completeness tables
+  19-image-qc.md            Machine metrics and self-calibrated thresholds
+examples/                   23 real run logs, failures included
 ```
 
+> **Language note.** The methodology files are written in Chinese — the skill was built for Chinese-language worldbuilding and its traps are Chinese-specific (e.g. a description of "交领长袍" defaults to a Japanese kimono, and "五个字" defaults to the Five Constants). An English translation of the body is not included yet. The cards and section numbers are language-neutral, so the structure is readable regardless.
+
 ---
 
-## 案例
+## Examples
 
-`examples/` 里是这套流程真实跑过的记录，**包含失败与返工**，不是成品展示。
+`examples/` holds real run logs, **including the failures and the rewrites** — not a portfolio.
 
-| 目录 | 压测了什么 |
+| Folder | What it stress-tested |
 |---|---|
-| `00-硅基秦` | 演化分支、全推、非碳基生物 |
-| `01-海底秦` | 封闭系统、已知生物、G0—G7 全流程、交付三问验收 |
-| `02-热带岛秦` | 环境移植（技术不变只换地理）、按卡实走 B 档 |
-| `03-交叉设定` | 双原型（哈利波特／火影）、规则增补、符号层与结构层的区分 |
-| `04-压测与审计` | 分类覆盖矩阵、G2 专项压测、卡片与方法文件的对偶审计 |
+| `00-silicon-qin` | Evolved branch, full derivation, non-carbon biology |
+| `01-undersea-qin` | Closed system, known biology, full G0–G7 run, three-question acceptance |
+| `02-island-qin` | Environment transplant (technology frozen, geography swapped), card-by-card Mode B walkthrough |
+| `03-crossovers` | Dual prototype (Harry Potter, Naruto), rule-injection magnitude, symbol layer vs structure layer |
+| `04-stress-and-audit` | Category coverage matrix, G2 deep stress, card-to-document duality audit |
 
-**这些记录的价值在失败处**：
+**The value is in the failure sections:**
 
-- 把"哈利波特世界"读成"有魔法的世界"，三张图的作品符号为零，全部作废 → 补出"符号层 vs 结构层"和开工前问询
-- 海底秦选了"需要呼吸空气"，却漏掉气囊 → 补出"全套推演四张表"
-- 十件器物里两次缺类（缺"衣"、缺"行"）→ 印证"衣食住行各至少一件"是有效约束
-- 写"五个字"得到"仁义礼智信" → 补出"文字要么写死要么不给"
-
----
-
-## 十五条原则（摘要）
-
-1. **先问，再推。**一个词有几种读法就先问是哪一层
-2. **先解读，再推演。**取符号层与结构层，不取"能力"；删掉核心能力后还认得出作品，才算取对了
-3. 设定不是猜，是推；每个结果都能回溯到上游一条依据
-4. 推的第一性是生物与环境，不是技术
-5. 技术决定"能不能"，制度决定"谁可以"
-6. 越重要的东西，介质越低技术；越重要，越离线
-7. 不能取消前提（用遗迹／失传／垄断解释技术为何不生效 ＝ 没设定）
-8. 特征权重大于科学原理，但科学底线不可破
-9. 特征要落在细节，不能照搬整体
-10. 每句外观都要能回溯
-11. 留白即默认包：写"类别词／只给数量／用减法描述"，模型一定用它最熟的东西填
-12. 形制决定辨识，装饰只影响细节
-13. 推演要推全套：选了分支就推全后果，一类要推"替换版＋新生版"两样
-14. 交付物要过三问：创意／辨识／物理
-15. 规则要能被执行：写成清单、要交、要打回
+- "Harry Potter world" read as "a world with magic" → three renders, zero recognizable symbols, all discarded → produced the symbol-layer rule and the six opening questions.
+- The undersea case chose "needs to breathe air" and forgot the air bladder → produced the four completeness tables.
+- The ten-object list was missing a category twice (clothing, then transport) → confirmed that "at least one per clothing/food/shelter/transport" is a real constraint.
+- Writing "five characters" produced 仁·义·礼·中·信 → produced "text is either written out in full or replaced by a mark".
 
 ---
 
-## 局限
+## The fifteen principles (abridged)
 
-- **它不会替你想题材。**输入得足够具体，它才有东西可推
-- **它是检查表驱动的。**跳过卡片直接写，质量会掉回"凭感觉"
-- **案例里的出图部分依赖具体模型**：本地 ComfyUI 与云端 Seedream 各自的行为都写进了 `16`，换模型需要重测
-- **中文语境的默认包是特定的**：汉服、五常、儒式器物、当代审美——`13` 四点八 有一张对照表
+1. **Ask before deriving.** One word, several readings — ask which layer.
+2. **Read before deriving.** Extract the symbol layer and the structure layer, never just "the ability". If the work is unrecognizable once its core ability is deleted, you extracted a genre, not a work.
+3. Settings are derived, not guessed; every result traces back to an upstream fact.
+4. Biology and environment come first, not technology.
+5. Technology decides *whether*; institutions decide *who*.
+6. The more important something is, the lower-tech its medium; the more important, the more offline.
+7. You may not cancel the premise (explaining away technology with ruins / lost arts / monopoly means there is no setting).
+8. Feature outranks scientific principle — but the physical floor cannot be broken.
+9. Features live in details, never in copied overall shapes.
+10. Every visual claim traces back to an environmental or institutional cause.
+11. **Blank space gets filled by the model's default package.** Name the shape, the count, the content — or it will.
+12. Form determines recognizability; decoration only affects detail.
+13. Derive the complete set: a chosen branch carries all of its consequences; each category needs both a *transposed* and a *newly born* version.
+14. Deliverables must pass three questions: creativity, recognizability, physics.
+15. Rules must be executable: written as checklists, submitted, sent back.
 
 ---
 
-## 许可
+## Limitations
 
-MIT。案例文档中的设定均为虚构。
+- **It will not invent your subject.** The input must be specific enough to derive from.
+- **It is checklist-driven.** Skip the cards and quality falls back to vibes.
+- **The rendering sections are model-specific.** Local ComfyUI and cloud Seedream were both measured, and their behaviours are recorded in `16`; a new model needs a new round of tests.
+- **The default-package traps are Chinese-specific.** `13` §4.8 has the measured table.
+
+---
+
+## License
+
+MIT. All settings in the examples are fictional.
